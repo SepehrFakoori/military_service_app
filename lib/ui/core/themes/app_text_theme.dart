@@ -1,0 +1,28 @@
+import 'package:flutter/material.dart';
+
+class AppTextTheme {
+  AppTextTheme._();
+
+  static const String fontFamily = 'IranYekanX';
+
+  static final TextTheme _base = ThemeData.light().textTheme;
+
+  static final TextTheme textTheme = _base.copyWith(
+    displayLarge: const TextStyle(fontSize: 56, fontWeight: FontWeight.w500),
+    displayMedium: const TextStyle(fontSize: 48, fontWeight: FontWeight.w500),
+    displaySmall: const TextStyle(fontSize: 32, fontWeight: FontWeight.w500),
+
+    headlineLarge: const TextStyle(fontSize: 24, fontWeight: FontWeight.w500),
+    headlineMedium: const TextStyle(fontSize: 20, fontWeight: FontWeight.w500),
+    headlineSmall: const TextStyle(fontSize: 18, fontWeight: FontWeight.w500),
+
+    titleLarge: const TextStyle(fontSize: 16, fontWeight: FontWeight.w500),
+    titleMedium: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500),
+
+    bodyLarge: const TextStyle(fontSize: 16, fontWeight: FontWeight.w400),
+    bodyMedium: const TextStyle(fontSize: 14, fontWeight: FontWeight.w400),
+
+    labelLarge: const TextStyle(fontSize: 12, fontWeight: FontWeight.w400),
+    labelSmall: const TextStyle(fontSize: 10, fontWeight: FontWeight.w400),
+  );
+}
