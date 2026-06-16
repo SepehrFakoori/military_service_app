@@ -123,113 +123,53 @@ abstract class AppLocalizations {
   /// **'علی محمدی'**
   String get fullNameHint;
 
-  /// No description provided for @nationalIdLabel.
-  ///
-  /// In fa, this message translates to:
-  /// **'کد ملی'**
-  String get nationalIdLabel;
-
-  /// No description provided for @emergencyPhoneLabel.
-  ///
-  /// In fa, this message translates to:
-  /// **'شماره تماس اضطراری'**
-  String get emergencyPhoneLabel;
-
-  /// No description provided for @educationLevelLabel.
-  ///
-  /// In fa, this message translates to:
-  /// **'آخرین مدرک تحصیلی'**
-  String get educationLevelLabel;
-
-  /// No description provided for @educationLevelBelowDiploma.
-  ///
-  /// In fa, this message translates to:
-  /// **'زیر دیپلم'**
-  String get educationLevelBelowDiploma;
-
-  /// No description provided for @educationLevelDiploma.
-  ///
-  /// In fa, this message translates to:
-  /// **'دیپلم'**
-  String get educationLevelDiploma;
-
-  /// No description provided for @educationLevelAssociate.
-  ///
-  /// In fa, this message translates to:
-  /// **'کاردانی'**
-  String get educationLevelAssociate;
-
-  /// No description provided for @educationLevelBachelor.
-  ///
-  /// In fa, this message translates to:
-  /// **'کارشناسی'**
-  String get educationLevelBachelor;
-
-  /// No description provided for @educationLevelMaster.
-  ///
-  /// In fa, this message translates to:
-  /// **'کارشناسی ارشد'**
-  String get educationLevelMaster;
-
-  /// No description provided for @educationLevelDoctorate.
-  ///
-  /// In fa, this message translates to:
-  /// **'دکتری'**
-  String get educationLevelDoctorate;
-
-  /// No description provided for @educationLevelSeminary.
-  ///
-  /// In fa, this message translates to:
-  /// **'حوزوی'**
-  String get educationLevelSeminary;
-
-  /// No description provided for @provinceResidenceLabel.
-  ///
-  /// In fa, this message translates to:
-  /// **'استان محل سکونت'**
-  String get provinceResidenceLabel;
-
-  /// No description provided for @loginPrivacyNote.
-  ///
-  /// In fa, this message translates to:
-  /// **'اطلاعات شخصی شما فقط برای شخصی‌سازی اپ استفاده می‌شه و هیچ‌جا ارسال نمی‌شه.'**
-  String get loginPrivacyNote;
-
-  /// No description provided for @serviceInfoTitle.
-  ///
-  /// In fa, this message translates to:
-  /// **'تاریخ اعزام و یکان'**
-  String get serviceInfoTitle;
-
-  /// No description provided for @serviceInfoSubtitle.
-  ///
-  /// In fa, this message translates to:
-  /// **'تاریخ شروع خدمتت و محل استقرارت رو وارد کن'**
-  String get serviceInfoSubtitle;
-
   /// No description provided for @serviceDispatchDateLabel.
   ///
   /// In fa, this message translates to:
   /// **'تاریخ اعزام'**
   String get serviceDispatchDateLabel;
 
-  /// No description provided for @unitLabel.
+  /// No description provided for @serviceIncrementTitle.
   ///
   /// In fa, this message translates to:
-  /// **'یگان / پادگان'**
-  String get unitLabel;
+  /// **'اضافه خدمت'**
+  String get serviceIncrementTitle;
 
-  /// No description provided for @provinceDutyLabel.
+  /// No description provided for @serviceIncrementDescription.
   ///
   /// In fa, this message translates to:
-  /// **'استان محل خدمت'**
-  String get provinceDutyLabel;
+  /// **'روزهایی که به خدمت اضافه می‌شود.'**
+  String get serviceIncrementDescription;
 
-  /// No description provided for @serviceCompletionHint.
+  /// No description provided for @serviceDecrementTitle.
   ///
   /// In fa, this message translates to:
-  /// **'با انتخاب موارد مشمول، تاریخ دقیق پایان خدمتت محاسبه می‌شه.'**
-  String get serviceCompletionHint;
+  /// **'کسری خدمت'**
+  String get serviceDecrementTitle;
+
+  /// No description provided for @serviceDecrementDescription.
+  ///
+  /// In fa, this message translates to:
+  /// **'روزهایی که از خدمت کم می‌شود.'**
+  String get serviceDecrementDescription;
+
+  /// No description provided for @serviceDurationLabel.
+  ///
+  /// In fa, this message translates to:
+  /// **'مدت خدمت پایه'**
+  String get serviceDurationLabel;
+
+  /// Service duration months
+  ///
+  /// In fa, this message translates to:
+  /// **'{count} ماه'**
+  String serviceDurationMonth(num count);
+
+  /// No description provided for @serviceDaysCountLabel.
+  ///
+  /// In fa, this message translates to:
+  /// **'تعداد روز'**
+  String get serviceDaysCountLabel;
 
   /// No description provided for @serviceEndDateLabel.
   ///
@@ -260,6 +200,18 @@ abstract class AppLocalizations {
   /// In fa, this message translates to:
   /// **'بازگشت'**
   String get previousStepButton;
+
+  /// No description provided for @saveButton.
+  ///
+  /// In fa, this message translates to:
+  /// **'ذخیره'**
+  String get saveButton;
+
+  /// No description provided for @cancelButton.
+  ///
+  /// In fa, this message translates to:
+  /// **'لغو'**
+  String get cancelButton;
 }
 
 class _AppLocalizationsDelegate

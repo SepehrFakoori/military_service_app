@@ -24,61 +24,35 @@ class AppLocalizationsFa extends AppLocalizations {
   String get fullNameHint => 'علی محمدی';
 
   @override
-  String get nationalIdLabel => 'کد ملی';
-
-  @override
-  String get emergencyPhoneLabel => 'شماره تماس اضطراری';
-
-  @override
-  String get educationLevelLabel => 'آخرین مدرک تحصیلی';
-
-  @override
-  String get educationLevelBelowDiploma => 'زیر دیپلم';
-
-  @override
-  String get educationLevelDiploma => 'دیپلم';
-
-  @override
-  String get educationLevelAssociate => 'کاردانی';
-
-  @override
-  String get educationLevelBachelor => 'کارشناسی';
-
-  @override
-  String get educationLevelMaster => 'کارشناسی ارشد';
-
-  @override
-  String get educationLevelDoctorate => 'دکتری';
-
-  @override
-  String get educationLevelSeminary => 'حوزوی';
-
-  @override
-  String get provinceResidenceLabel => 'استان محل سکونت';
-
-  @override
-  String get loginPrivacyNote =>
-      'اطلاعات شخصی شما فقط برای شخصی‌سازی اپ استفاده می‌شه و هیچ‌جا ارسال نمی‌شه.';
-
-  @override
-  String get serviceInfoTitle => 'تاریخ اعزام و یکان';
-
-  @override
-  String get serviceInfoSubtitle =>
-      'تاریخ شروع خدمتت و محل استقرارت رو وارد کن';
-
-  @override
   String get serviceDispatchDateLabel => 'تاریخ اعزام';
 
   @override
-  String get unitLabel => 'یگان / پادگان';
+  String get serviceIncrementTitle => 'اضافه خدمت';
 
   @override
-  String get provinceDutyLabel => 'استان محل خدمت';
+  String get serviceIncrementDescription => 'روزهایی که به خدمت اضافه می‌شود.';
 
   @override
-  String get serviceCompletionHint =>
-      'با انتخاب موارد مشمول، تاریخ دقیق پایان خدمتت محاسبه می‌شه.';
+  String get serviceDecrementTitle => 'کسری خدمت';
+
+  @override
+  String get serviceDecrementDescription => 'روزهایی که از خدمت کم می‌شود.';
+
+  @override
+  String get serviceDurationLabel => 'مدت خدمت پایه';
+
+  @override
+  String serviceDurationMonth(num count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
+      locale: localeName,
+    );
+    final String countString = countNumberFormat.format(count);
+
+    return '$countString ماه';
+  }
+
+  @override
+  String get serviceDaysCountLabel => 'تعداد روز';
 
   @override
   String get serviceEndDateLabel => 'تاریخ پایان خدمت';
@@ -120,4 +94,10 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get previousStepButton => 'بازگشت';
+
+  @override
+  String get saveButton => 'ذخیره';
+
+  @override
+  String get cancelButton => 'لغو';
 }

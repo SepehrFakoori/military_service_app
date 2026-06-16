@@ -17,14 +17,19 @@ dependencies:
     sdk: flutter
   intl: ^0.20.2
   flutter_svg: ^2.3.0
-  smooth_page_indicator: ^2.0.1
   persian_datetime_picker: ^3.2.0
+  flutter_riverpod: ^3.3.2
+  riverpod_annotation: ^4.0.3
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
 
   flutter_lints: ^6.0.0
+  build_runner: ^2.15.0
+  riverpod_generator: ^4.0.4
 
 
 flutter:

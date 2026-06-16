@@ -6,6 +6,7 @@ class AppRoute {
 }
 
 class Routes {
-  static const login = AppRoute(path: '/login', name: 'login');
+  static const splash = AppRoute(path: '/splash', name: 'splash');
+  static const onBoarding = AppRoute(path: '/on-boarding', name: 'onboarding');
   static const home = AppRoute(path: '/', name: 'home');
 }

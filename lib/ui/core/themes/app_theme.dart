@@ -85,10 +85,46 @@ class AppTheme {
           ),
           minimumSize: WidgetStatePropertyAll(Size.fromHeight(48)),
           alignment: .center,
-          backgroundColor: WidgetStatePropertyAll<Color>(colors.primary),
-          foregroundColor: WidgetStatePropertyAll<Color>(colors.textPrimary),
+          backgroundColor: WidgetStateColor.resolveWith((states) {
+            final color = switch (states) {
+              _ when states.contains(WidgetState.disabled) =>
+                colors.surfaceVariant,
+              _ => colors.primary,
+            };
+            return color;
+          }),
+          foregroundColor: WidgetStateColor.resolveWith((states) {
+            final color = switch (states) {
+              _ when states.contains(WidgetState.disabled) =>
+                colors.textDisabled,
+              _ => colors.textPrimary,
+            };
+            return color;
+          }),
         ),
       ),
+
+      iconButtonTheme: IconButtonThemeData(
+        style: ButtonStyle(
+          side: WidgetStateBorderSide.resolveWith((states) {
+            final color = switch (states) {
+              _ when states.contains(WidgetState.pressed) => colors.secondary,
+              _ => colors.surfaceVariant,
+            };
+            return BorderSide(color: color, style: .solid);
+          }),
+          backgroundColor: WidgetStatePropertyAll(colors.background),
+          foregroundColor: WidgetStateColor.resolveWith((states) {
+            final color = switch (states) {
+              _ when states.contains(WidgetState.pressed) => colors.secondary,
+              _ => colors.textPrimary,
+            };
+            return color;
+          }),
+        ),
+      ),
+
+      iconTheme: IconThemeData(color: colors.textPrimary),
 
       textButtonTheme: TextButtonThemeData(
         style: ButtonStyle(

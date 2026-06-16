@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:soldier_assistant_application/ui/core/extensions/build_context_extensions.dart';
 
 class AppTextFormField extends StatelessWidget {
+  final TextEditingController? controller;
   final String labelText;
   final String? hintText;
   final TextInputAction? textInputAction;
@@ -11,6 +12,7 @@ class AppTextFormField extends StatelessWidget {
   final bool isOptional;
   final Widget? suffix;
   final GestureTapCallback? onTap;
+  final ValueChanged<String>? onChanged;
 
   const AppTextFormField({
     super.key,
@@ -22,6 +24,8 @@ class AppTextFormField extends StatelessWidget {
     this.readOnly = false,
     this.suffix,
     this.onTap,
+    this.onChanged,
+    this.controller,
   }) : isOptional = false;
 
   const AppTextFormField.optional({
@@ -32,6 +36,8 @@ class AppTextFormField extends StatelessWidget {
     this.textInputType,
     this.initialValue,
     this.onTap,
+    this.onChanged,
+    this.controller,
   }) : readOnly = true,
        isOptional = true,
        suffix = null;
@@ -39,7 +45,9 @@ class AppTextFormField extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return TextFormField(
+      controller: controller,
       onTap: onTap,
+      onChanged: onChanged,
       maxLines: 1,
       keyboardType: textInputType,
       cursorColor: context.colors.secondary,

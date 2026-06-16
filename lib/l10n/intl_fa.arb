@@ -1,5 +1,4 @@
 {
-
     "appName": "سربازنامه",
 
     "loginPersonalInfoTitle": "اطلاعات شخصی",
@@ -8,56 +7,54 @@
     "fullNameLabel": "نام و نام\u200Cخانوادگی",
     "fullNameHint": "علی محمدی",
 
-    "nationalIdLabel": "کد ملی",
-    "emergencyPhoneLabel": "شماره تماس اضطراری",
-
-    "educationLevelLabel": "آخرین مدرک تحصیلی",
-
-    "educationLevelBelowDiploma": "زیر دیپلم",
-    "educationLevelDiploma": "دیپلم",
-    "educationLevelAssociate": "کاردانی",
-    "educationLevelBachelor": "کارشناسی",
-    "educationLevelMaster": "کارشناسی ارشد",
-    "educationLevelDoctorate": "دکتری",
-    "educationLevelSeminary": "حوزوی",
-
-    "provinceResidenceLabel": "استان محل سکونت",
-
-    "loginPrivacyNote": "اطلاعات شخصی شما فقط برای شخصی‌سازی اپ استفاده می‌شه و هیچ‌جا ارسال نمی‌شه.",
-
-    "serviceInfoTitle": "تاریخ اعزام و یکان",
-    "serviceInfoSubtitle": "تاریخ شروع خدمتت و محل استقرارت رو وارد کن",
-
     "serviceDispatchDateLabel": "تاریخ اعزام",
 
-    "unitLabel": "یگان / پادگان",
-    "provinceDutyLabel": "استان محل خدمت",
+    "serviceIncrementTitle": "اضافه خدمت",
+    "serviceIncrementDescription": "روزهایی که به خدمت اضافه می\u200Cشود.",
 
-    "serviceCompletionHint": "با انتخاب موارد مشمول، تاریخ دقیق پایان خدمتت محاسبه می‌شه.",
+    "serviceDecrementTitle": "کسری خدمت",
+    "serviceDecrementDescription": "روزهایی که از خدمت کم می\u200Cشود.",
+
+    "serviceDurationLabel": "مدت خدمت پایه",
+    "serviceDurationMonth": "{count} ماه",
+    "@serviceDurationMonth": {
+        "description": "Service duration months",
+        "placeholders": {
+            "count": {
+                "type": "num",
+                "format": "compact"
+            }
+        }
+    },
+
+    "serviceDaysCountLabel": "تعداد روز",
+
     "serviceEndDateLabel": "تاریخ پایان خدمت",
 
     "serviceRemainingDays": "{count, plural, =0{اتمام خدمت} other{{count} روز خدمت}}",
     "@serviceRemainingDays": {
-      "description": "Remaining service days",
-      "placeholders": {
-        "count": {
-          "type": "num",
-          "format": "compact"
+        "description": "Remaining service days",
+        "placeholders": {
+            "count": {
+                "type": "num",
+                "format": "compact"
+            }
         }
-      }
     },
 
     "serviceDecrementDays": "{count, plural, =0{بدون کسری} other{{count} روز کسری}}",
     "@serviceDecrementDays": {
-      "description": "Service deduction days",
-      "placeholders": {
-        "count": {
-          "type": "num",
-          "format": "compact"
+        "description": "Service deduction days",
+        "placeholders": {
+            "count": {
+                "type": "num",
+                "format": "compact"
+            }
         }
-      }
     },
 
     "nextStepButton": "مرحله بعدی",
-    "previousStepButton": "بازگشت"
+    "previousStepButton": "بازگشت",
+    "saveButton": "ذخیره",
+    "cancelButton": "لغو"
 }
