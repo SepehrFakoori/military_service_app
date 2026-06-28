@@ -1,18 +1,15 @@
-import 'package:flutter/foundation.dart';
 import 'package:riverpod_annotation/riverpod_annotation.dart';
-import 'package:soldier_assistant_application/data/repositories/user_repository_impl.dart';
 import 'package:soldier_assistant_application/domain/models/user.dart';
 import 'package:soldier_assistant_application/domain/repositories/user_repository.dart';
-import 'package:soldier_assistant_application/ui/onboarding/view_models/login_state.dart';
+import 'package:soldier_assistant_application/providers/providers.dart';
+import 'package:soldier_assistant_application/ui/onboarding/view_models/on_boarding_state.dart';
 
-part 'login_view_model.g.dart';
+part 'on_boarding_view_model.g.dart';
 
 @riverpod
-class LoginViewModel extends _$LoginViewModel {
-  final UserRepository _repository = UserRepositoryImpl();
-
+class OnBoardingViewModel extends _$OnBoardingViewModel {
   @override
-  LoginState build() => LoginState(
+  OnBoardingState build() => OnBoardingState(
     fullName: '',
     enlistmentDate: DateTime.now(),
     durationMonths: 21,
@@ -46,7 +43,9 @@ class LoginViewModel extends _$LoginViewModel {
     }
   }
 
-  void saveServiceRecord() async {
+  Future<void> saveServiceRecord() async {
+    final UserRepository repo = ref.read(userRepositoryProvider);
+
     final User user = User(
       fullName: state.fullName,
       enlistmentDate: state.enlistmentDate,
@@ -54,9 +53,6 @@ class LoginViewModel extends _$LoginViewModel {
       extraServiceDays: state.extraServiceDays,
       reductionDays: state.reductionDays,
     );
-    if (kDebugMode) {
-      print(user);
-    }
-    await _repository.saveUser(user);
+    await repo.saveUser(user);
   }
 }

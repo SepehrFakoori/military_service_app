@@ -1,8 +1,10 @@
 {
     "appName": "سربازنامه",
 
-    "loginPersonalInfoTitle": "اطلاعات شخصی",
-    "loginPersonalInfoSubtitle": "نام و مشخصات پایه‌ات رو وارد کن",
+    "onBoardingSubtitle": "اطلاعات خدمت خود را وارد کنید",
+    "onBoardingPersonalInfoLabel": "اطلاعات فردی",
+    "onBoardingServiceInfoLabel": "اطلاعات خدمت",
+    "onBoardingExtraAndReductionInfoLabel": "اضافه خدمت و کسری",
 
     "fullNameLabel": "نام و نام\u200Cخانوادگی",
     "fullNameHint": "علی محمدی",
@@ -53,6 +55,18 @@
         }
     },
 
+    "serviceProgressLabel": "پیشرفت خدمت",
+    "remainingDaysLabel": "روز باقی\u200Cمانده",
+    "spentDaysLabel": "روز سپری شده",
+
+    "secondsLabel": "ثانیه",
+    "minutesLabel": "دقیقه",
+    "hoursLabel": "ساعت",
+    "daysLabel": "روز",
+
+    "welcomeLabel": "خوش آمدید،",
+
+    "editButton": "ویرایش",
     "nextStepButton": "مرحله بعدی",
     "previousStepButton": "بازگشت",
     "saveButton": "ذخیره",

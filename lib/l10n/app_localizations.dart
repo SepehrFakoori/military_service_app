@@ -99,17 +99,29 @@ abstract class AppLocalizations {
   /// **'سربازنامه'**
   String get appName;
 
-  /// No description provided for @loginPersonalInfoTitle.
+  /// No description provided for @onBoardingSubtitle.
   ///
   /// In fa, this message translates to:
-  /// **'اطلاعات شخصی'**
-  String get loginPersonalInfoTitle;
+  /// **'اطلاعات خدمت خود را وارد کنید'**
+  String get onBoardingSubtitle;
 
-  /// No description provided for @loginPersonalInfoSubtitle.
+  /// No description provided for @onBoardingPersonalInfoLabel.
   ///
   /// In fa, this message translates to:
-  /// **'نام و مشخصات پایه‌ات رو وارد کن'**
-  String get loginPersonalInfoSubtitle;
+  /// **'اطلاعات فردی'**
+  String get onBoardingPersonalInfoLabel;
+
+  /// No description provided for @onBoardingServiceInfoLabel.
+  ///
+  /// In fa, this message translates to:
+  /// **'اطلاعات خدمت'**
+  String get onBoardingServiceInfoLabel;
+
+  /// No description provided for @onBoardingExtraAndReductionInfoLabel.
+  ///
+  /// In fa, this message translates to:
+  /// **'اضافه خدمت و کسری'**
+  String get onBoardingExtraAndReductionInfoLabel;
 
   /// No description provided for @fullNameLabel.
   ///
@@ -188,6 +200,60 @@ abstract class AppLocalizations {
   /// In fa, this message translates to:
   /// **'{count, plural, =0{بدون کسری} other{{count} روز کسری}}'**
   String serviceDecrementDays(num count);
+
+  /// No description provided for @serviceProgressLabel.
+  ///
+  /// In fa, this message translates to:
+  /// **'پیشرفت خدمت'**
+  String get serviceProgressLabel;
+
+  /// No description provided for @remainingDaysLabel.
+  ///
+  /// In fa, this message translates to:
+  /// **'روز باقی‌مانده'**
+  String get remainingDaysLabel;
+
+  /// No description provided for @spentDaysLabel.
+  ///
+  /// In fa, this message translates to:
+  /// **'روز سپری شده'**
+  String get spentDaysLabel;
+
+  /// No description provided for @secondsLabel.
+  ///
+  /// In fa, this message translates to:
+  /// **'ثانیه'**
+  String get secondsLabel;
+
+  /// No description provided for @minutesLabel.
+  ///
+  /// In fa, this message translates to:
+  /// **'دقیقه'**
+  String get minutesLabel;
+
+  /// No description provided for @hoursLabel.
+  ///
+  /// In fa, this message translates to:
+  /// **'ساعت'**
+  String get hoursLabel;
+
+  /// No description provided for @daysLabel.
+  ///
+  /// In fa, this message translates to:
+  /// **'روز'**
+  String get daysLabel;
+
+  /// No description provided for @welcomeLabel.
+  ///
+  /// In fa, this message translates to:
+  /// **'خوش آمدید،'**
+  String get welcomeLabel;
+
+  /// No description provided for @editButton.
+  ///
+  /// In fa, this message translates to:
+  /// **'ویرایش'**
+  String get editButton;
 
   /// No description provided for @nextStepButton.
   ///

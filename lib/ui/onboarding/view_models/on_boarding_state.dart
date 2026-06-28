@@ -1,4 +1,4 @@
-class LoginState {
+class OnBoardingState {
   final String fullName;
   final DateTime enlistmentDate;
   final int durationMonths;
@@ -7,7 +7,7 @@ class LoginState {
   final int extraServiceDays;
   final int reductionDays;
 
-  const LoginState({
+  const OnBoardingState({
     required this.fullName,
     required this.enlistmentDate,
     required this.durationMonths,
@@ -17,7 +17,7 @@ class LoginState {
     required this.reductionDays,
   });
 
-  LoginState copyWith({
+  OnBoardingState copyWith({
     String? fullName,
     DateTime? enlistmentDate,
     int? durationMonths,
@@ -26,7 +26,7 @@ class LoginState {
     int? extraServiceDays,
     int? reductionDays,
   }) {
-    return LoginState(
+    return OnBoardingState(
       fullName: fullName ?? this.fullName,
       enlistmentDate: enlistmentDate ?? this.enlistmentDate,
       durationMonths: durationMonths ?? this.durationMonths,

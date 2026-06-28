@@ -30,6 +30,7 @@ dev_dependencies:
   flutter_lints: ^6.0.0
   build_runner: ^2.15.0
   riverpod_generator: ^4.0.4
+  flutter_launcher_icons: any
 
 
 flutter:
@@ -38,6 +39,7 @@ flutter:
 
   assets:
     - assets/icons/
+    - assets/images/
 
 
   fonts:
@@ -51,3 +53,14 @@ flutter:
           weight: 600
         - asset: assets/fonts/IRANYekanXFaNum-Bold.ttf
           weight: 700
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/soldier.png"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+  web:
+    generate: true
+    image_path: "assets/images/soldier.png"
+    background_color: "#hexcode"
+    theme_color: "#hexcode"

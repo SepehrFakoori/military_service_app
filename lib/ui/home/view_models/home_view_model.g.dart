@@ -41,7 +41,7 @@ final class HomeViewModelProvider
   }
 }
 
-String _$homeViewModelHash() => r'ba12228b578cacb8a8a6d527fb58d50092b9a187';
+String _$homeViewModelHash() => r'069a745500bcc3a6712f5d11642bacf131bec541';
 
 abstract class _$HomeViewModel extends $Notifier<HomeState> {
   HomeState build();

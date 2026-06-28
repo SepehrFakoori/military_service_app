@@ -1,6 +1,6 @@
 // GENERATED CODE - DO NOT MODIFY BY HAND
 
-part of 'login_view_model.dart';
+part of 'splash_view_model.dart';
 
 // **************************************************************************
 // RiverpodGenerator
@@ -9,51 +9,51 @@ part of 'login_view_model.dart';
 // GENERATED CODE - DO NOT MODIFY BY HAND
 // ignore_for_file: type=lint, type=warning
 
-@ProviderFor(LoginViewModel)
-final loginViewModelProvider = LoginViewModelProvider._();
+@ProviderFor(SplashViewModel)
+final splashViewModelProvider = SplashViewModelProvider._();
 
-final class LoginViewModelProvider
-    extends $NotifierProvider<LoginViewModel, LoginState> {
-  LoginViewModelProvider._()
+final class SplashViewModelProvider
+    extends $NotifierProvider<SplashViewModel, SplashState> {
+  SplashViewModelProvider._()
     : super(
         from: null,
         argument: null,
         retry: null,
-        name: r'loginViewModelProvider',
+        name: r'splashViewModelProvider',
         isAutoDispose: true,
         dependencies: null,
         $allTransitiveDependencies: null,
       );
 
   @override
-  String debugGetCreateSourceHash() => _$loginViewModelHash();
+  String debugGetCreateSourceHash() => _$splashViewModelHash();
 
   @$internal
   @override
-  LoginViewModel create() => LoginViewModel();
+  SplashViewModel create() => SplashViewModel();
 
   /// {@macro riverpod.override_with_value}
-  Override overrideWithValue(LoginState value) {
+  Override overrideWithValue(SplashState value) {
     return $ProviderOverride(
       origin: this,
-      providerOverride: $SyncValueProvider<LoginState>(value),
+      providerOverride: $SyncValueProvider<SplashState>(value),
     );
   }
 }
 
-String _$loginViewModelHash() => r'8c86c3768ecb24ac4eaa80c44242022678dd992f';
+String _$splashViewModelHash() => r'111ca6340baa479022b028eba42b87ebd61d5246';
 
-abstract class _$LoginViewModel extends $Notifier<LoginState> {
-  LoginState build();
+abstract class _$SplashViewModel extends $Notifier<SplashState> {
+  SplashState build();
   @$mustCallSuper
   @override
   WhenComplete runBuild() {
-    final ref = this.ref as $Ref<LoginState, LoginState>;
+    final ref = this.ref as $Ref<SplashState, SplashState>;
     final element =
         ref.element
             as $ClassProviderElement<
-              AnyNotifier<LoginState, LoginState>,
-              LoginState,
+              AnyNotifier<SplashState, SplashState>,
+              SplashState,
               Object?,
               Object?
             >;

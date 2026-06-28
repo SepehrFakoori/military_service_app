@@ -12,10 +12,16 @@ class AppLocalizationsFa extends AppLocalizations {
   String get appName => 'سربازنامه';
 
   @override
-  String get loginPersonalInfoTitle => 'اطلاعات شخصی';
+  String get onBoardingSubtitle => 'اطلاعات خدمت خود را وارد کنید';
 
   @override
-  String get loginPersonalInfoSubtitle => 'نام و مشخصات پایه‌ات رو وارد کن';
+  String get onBoardingPersonalInfoLabel => 'اطلاعات فردی';
+
+  @override
+  String get onBoardingServiceInfoLabel => 'اطلاعات خدمت';
+
+  @override
+  String get onBoardingExtraAndReductionInfoLabel => 'اضافه خدمت و کسری';
 
   @override
   String get fullNameLabel => 'نام و نام‌خانوادگی';
@@ -88,6 +94,33 @@ class AppLocalizationsFa extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get serviceProgressLabel => 'پیشرفت خدمت';
+
+  @override
+  String get remainingDaysLabel => 'روز باقی‌مانده';
+
+  @override
+  String get spentDaysLabel => 'روز سپری شده';
+
+  @override
+  String get secondsLabel => 'ثانیه';
+
+  @override
+  String get minutesLabel => 'دقیقه';
+
+  @override
+  String get hoursLabel => 'ساعت';
+
+  @override
+  String get daysLabel => 'روز';
+
+  @override
+  String get welcomeLabel => 'خوش آمدید،';
+
+  @override
+  String get editButton => 'ویرایش';
 
   @override
   String get nextStepButton => 'مرحله بعدی';
